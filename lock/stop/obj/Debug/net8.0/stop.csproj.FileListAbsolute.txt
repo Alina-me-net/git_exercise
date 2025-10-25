@@ -1,0 +1,14 @@
+C:\Users\alina\source\repos\lock\stop\bin\Debug\net8.0\stop.exe
+C:\Users\alina\source\repos\lock\stop\bin\Debug\net8.0\stop.deps.json
+C:\Users\alina\source\repos\lock\stop\bin\Debug\net8.0\stop.runtimeconfig.json
+C:\Users\alina\source\repos\lock\stop\bin\Debug\net8.0\stop.dll
+C:\Users\alina\source\repos\lock\stop\bin\Debug\net8.0\stop.pdb
+C:\Users\alina\source\repos\lock\stop\obj\Debug\net8.0\stop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alina\source\repos\lock\stop\obj\Debug\net8.0\stop.AssemblyInfoInputs.cache
+C:\Users\alina\source\repos\lock\stop\obj\Debug\net8.0\stop.AssemblyInfo.cs
+C:\Users\alina\source\repos\lock\stop\obj\Debug\net8.0\stop.csproj.CoreCompileInputs.cache
+C:\Users\alina\source\repos\lock\stop\obj\Debug\net8.0\stop.dll
+C:\Users\alina\source\repos\lock\stop\obj\Debug\net8.0\refint\stop.dll
+C:\Users\alina\source\repos\lock\stop\obj\Debug\net8.0\stop.pdb
+C:\Users\alina\source\repos\lock\stop\obj\Debug\net8.0\stop.genruntimeconfig.cache
+C:\Users\alina\source\repos\lock\stop\obj\Debug\net8.0\ref\stop.dll

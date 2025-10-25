@@ -1,0 +1,14 @@
+C:\Users\alina\source\repos\lock\lock2\bin\Debug\net8.0\lock2.exe
+C:\Users\alina\source\repos\lock\lock2\bin\Debug\net8.0\lock2.deps.json
+C:\Users\alina\source\repos\lock\lock2\bin\Debug\net8.0\lock2.runtimeconfig.json
+C:\Users\alina\source\repos\lock\lock2\bin\Debug\net8.0\lock2.dll
+C:\Users\alina\source\repos\lock\lock2\bin\Debug\net8.0\lock2.pdb
+C:\Users\alina\source\repos\lock\lock2\obj\Debug\net8.0\lock2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alina\source\repos\lock\lock2\obj\Debug\net8.0\lock2.AssemblyInfoInputs.cache
+C:\Users\alina\source\repos\lock\lock2\obj\Debug\net8.0\lock2.AssemblyInfo.cs
+C:\Users\alina\source\repos\lock\lock2\obj\Debug\net8.0\lock2.csproj.CoreCompileInputs.cache
+C:\Users\alina\source\repos\lock\lock2\obj\Debug\net8.0\lock2.dll
+C:\Users\alina\source\repos\lock\lock2\obj\Debug\net8.0\refint\lock2.dll
+C:\Users\alina\source\repos\lock\lock2\obj\Debug\net8.0\lock2.pdb
+C:\Users\alina\source\repos\lock\lock2\obj\Debug\net8.0\lock2.genruntimeconfig.cache
+C:\Users\alina\source\repos\lock\lock2\obj\Debug\net8.0\ref\lock2.dll

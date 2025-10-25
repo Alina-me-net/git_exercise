@@ -1,0 +1,14 @@
+C:\Users\alina\source\repos\lock\producer\bin\Debug\net8.0\producer.exe
+C:\Users\alina\source\repos\lock\producer\bin\Debug\net8.0\producer.deps.json
+C:\Users\alina\source\repos\lock\producer\bin\Debug\net8.0\producer.runtimeconfig.json
+C:\Users\alina\source\repos\lock\producer\bin\Debug\net8.0\producer.dll
+C:\Users\alina\source\repos\lock\producer\bin\Debug\net8.0\producer.pdb
+C:\Users\alina\source\repos\lock\producer\obj\Debug\net8.0\producer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alina\source\repos\lock\producer\obj\Debug\net8.0\producer.AssemblyInfoInputs.cache
+C:\Users\alina\source\repos\lock\producer\obj\Debug\net8.0\producer.AssemblyInfo.cs
+C:\Users\alina\source\repos\lock\producer\obj\Debug\net8.0\producer.csproj.CoreCompileInputs.cache
+C:\Users\alina\source\repos\lock\producer\obj\Debug\net8.0\producer.dll
+C:\Users\alina\source\repos\lock\producer\obj\Debug\net8.0\refint\producer.dll
+C:\Users\alina\source\repos\lock\producer\obj\Debug\net8.0\producer.pdb
+C:\Users\alina\source\repos\lock\producer\obj\Debug\net8.0\producer.genruntimeconfig.cache
+C:\Users\alina\source\repos\lock\producer\obj\Debug\net8.0\ref\producer.dll

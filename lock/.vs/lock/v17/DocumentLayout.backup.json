@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alina\\source\\repos\\lock\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1066F00-1B4D-4071-B3CE-5FF5B12AAB43}|stop\\stop.csproj|c:\\users\\alina\\source\\repos\\lock\\stop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1066F00-1B4D-4071-B3CE-5FF5B12AAB43}|stop\\stop.csproj|solutionrelative:stop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E3DAB1E-7DAC-4B61-B60E-C8CF76808D0B}|producer\\producer.csproj|c:\\users\\alina\\source\\repos\\lock\\producer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E3DAB1E-7DAC-4B61-B60E-C8CF76808D0B}|producer\\producer.csproj|solutionrelative:producer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DF98299-6E78-4168-821F-AC1A65963F3C}|lock2\\lock2.csproj|c:\\users\\alina\\source\\repos\\lock\\lock2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DF98299-6E78-4168-821F-AC1A65963F3C}|lock2\\lock2.csproj|solutionrelative:lock2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B6B5DB3-570C-43E5-9A5F-23BEE353751E}|lock\\lock.csproj|c:\\users\\alina\\source\\repos\\lock\\lock\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B6B5DB3-570C-43E5-9A5F-23BEE353751E}|lock\\lock.csproj|solutionrelative:lock\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alina\\source\\repos\\lock\\lock2\\Program.cs",
+              "RelativeDocumentMoniker": "lock2\\Program.cs",
+              "ToolTip": "C:\\Users\\alina\\source\\repos\\lock\\lock2\\Program.cs",
+              "RelativeToolTip": "lock2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T09:54:40.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alina\\source\\repos\\lock\\producer\\Program.cs",
+              "RelativeDocumentMoniker": "producer\\Program.cs",
+              "ToolTip": "C:\\Users\\alina\\source\\repos\\lock\\producer\\Program.cs",
+              "RelativeToolTip": "producer\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T10:34:08.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alina\\source\\repos\\lock\\stop\\Program.cs",
+              "RelativeDocumentMoniker": "stop\\Program.cs",
+              "ToolTip": "C:\\Users\\alina\\source\\repos\\lock\\stop\\Program.cs",
+              "RelativeToolTip": "stop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T10:20:47.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alina\\source\\repos\\lock\\lock\\Program.cs",
+              "RelativeDocumentMoniker": "lock\\Program.cs",
+              "ToolTip": "C:\\Users\\alina\\source\\repos\\lock\\lock\\Program.cs",
+              "RelativeToolTip": "lock\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T09:06:00.288Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
